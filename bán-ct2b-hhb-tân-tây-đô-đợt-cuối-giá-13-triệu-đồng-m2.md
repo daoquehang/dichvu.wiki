@@ -1,0 +1,9 @@
+Ngày 30.5.2014, Siêu thị dự án Bất động sản STDA sẽ mở bán những căn hộ cuối cùng của 2 tòa chung cư CT2B và HHB với giá từ 13,5 triệu/m2 đã bao gồm VAT và gói nội thất lên tới 110 triệu đồng.
+Chung cư CT2B, HHB thuộc Khi đô thị mới Tân Tây Đô (Đan Phượng), tiếp giáp đường Quốc lộ 32 và đường Hoàng Quốc Việt kéo dài, thuộc khu địa giới hành chính mở rộng trong tương lai và được đánh giá sẽ trở thành một đô thị vệ tinh của Hà Nội.
+Khách hàng có nhu cầu thực, muốn mua căn hộ được vào ở ngay với giá trên dưới 1 tỷ đồng thì 3 tòa chung cư (CT2A, CT2B, HHB) tại Khu Đô thị mới Tân Tây Đô là lựa chọn lí tưởng. Tuy nhiên, hiện tất cả các căn hộ CT2A đã có chủ, khách hàng chỉ còn cơ hội với những căn cuối cùng tại 2 tòa [chung cư ct2b](http://stda.vn/du-an/chung-cu-ct2b-hhb-tan-tay-do/1230) và HHB.
+Dự án CT2B và HHB
+Tòa CT2B và HHB sát cạnh CT2A, giá bán căn hộ của CT2B và HHB cũng tương đương CT2A hoặc nhỉnh hơn một chút do các căn hộ tại 2 tòa này có diện tích lớn hơn (từ 76,3 m2 đến 107 m2), nội thất căn hộ được hoàn thiện hơn, chất lượng cao cấp hơn. Với những khách hàng đăng ký mua căn hộ của 2 tòa CT2B và HHB tại Siêu thị dự án Bất động sản STDA trước ngày 15/6/2014 sẽ được tặng gói nội thất lên tới 110 triệu đồng bao gồm: Tủ âm tường, Tủ bếp, gường ngủ, Sofa, tủ sách, bàn học, bàn làm việc … Khách hàng nhận bàn giao căn hộ vào tháng 6 tới đây sẽ được vào ở ngay mà không mất công sức và thời gian chờ đợi hoàn thiện nội thất.
+CT2B và HHB
+Nằm trong quần thể khu đô thị mới Tân Tây ĐÔ, CT2B và HHB hội tụ đầy đủ các dịch vụ tiện ích như trường học, trung tâm thương mại, chăm sóc sức khỏe, bể bơi... sẽ đáp ứng mọi nhu cầu về sinh hoạt, vui chơi giải trí của cư dân.
+
+Để nhận thư mời tham dự mở bán những căn hộ cuối cùng thuộc 2 tòa CT2B, [hhb tân tây đô](http://stda.vn/du-an/chung-cu-ct2b-hhb-tan-tay-do/1230) với ưu đãi lớn, quý khách hàng liên hệ: Siêu thị dự án Bất động sản STDA 137 Nguyễn ngọc Vũ, Hà Nội. Hotline: 0988 21 88 68.
